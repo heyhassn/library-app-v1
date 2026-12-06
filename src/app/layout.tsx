@@ -61,8 +61,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Cadie",
     description: "Your personal library for the internet",
-    site: "@uxmohamed_",
-    creator: "@uxmohamed_",
+    site: "@heyhassn",
+    creator: "@heyhassn",
     images: [
       {
         url: `${SITE_URL}/og-image.png`,

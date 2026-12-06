@@ -61,9 +61,9 @@ export function SettingsAbout() {
               variant="secondary"
               size="sm"
               className="w-full gap-2"
-              render={<a href="https://x.com/uxmohamed_" target="_blank" rel="noopener noreferrer" />}
+              render={<a href="https://x.com/heyhassn" target="_blank" rel="noopener noreferrer" />}
             >
-              Follow @uxmohamed_
+              Follow @heyhassn
               <IconArrowRight className="h-3 w-3 opacity-50" />
             </Button>
           </div>
@@ -82,7 +82,7 @@ export function SettingsAbout() {
               variant="secondary"
               size="sm"
               className="w-full justify-between"
-              render={<a href="https://x.com/uxmohamed_" target="_blank" rel="noopener noreferrer" />}
+              render={<a href="https://x.com/heyhassn" target="_blank" rel="noopener noreferrer" />}
             >
               <span>Open X Profile</span>
               <IconArrowRight className="h-3 w-3 opacity-50" />
