@@ -1,13 +1,13 @@
 # GitHub Issue Backlog For Architecture Improvements
 
-Prepared for: `uxmohamed/caddy`  
-Primary contact: `@uxmohamed`  
-Target issues page: [https://github.com/uxmohamed/caddy/issues](https://github.com/uxmohamed/caddy/issues)
+Prepared for: `heyhassn/caddy`  
+Primary contact: `@heyhassn`  
+Target issues page: [https://github.com/heyhassn/caddy/issues](https://github.com/heyhassn/caddy/issues)
 
 ## Notes
 - This workspace does not have an authenticated GitHub client configured, so these issues are drafted here for manual posting.
 - The issue set is based on the architecture review of [`docs/system-architecture.mmd`](./system-architecture.mmd) plus the follow-up risks identified during review.
-- The default owner/contact is `@uxmohamed`, based on [`CODEOWNERS`](../CODEOWNERS).
+- The default owner/contact is `@heyhassn`, based on [`CODEOWNERS`](../CODEOWNERS).
 - These drafts are written so each section can be copied directly into a GitHub issue.
 
 ## Recommended Posting Order
@@ -41,10 +41,10 @@ P1
 `security`, `auth`, `backend`, `architecture`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 The current auth path distinguishes between session-cookie requests and Bearer-token requests, but the Bearer-token path is elevated to a service-role Supabase client inside the shared data-access helper.
@@ -106,10 +106,10 @@ P1
 `security`, `auth`, `extension`, `backend`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 Extension auth uses long-lived opaque tokens stored hashed in `api_tokens`, with `expires_at` and `last_used_at`, but the current model does not expose a stronger capability boundary.
@@ -172,10 +172,10 @@ P1
 `billing`, `frontend`, `realtime`, `ux`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 Billing state currently reaches the frontend via `GET /api/billing/status` and optional `POST /api/billing/sync`, with the dashboard using a `billing_success=1` return-param workflow after checkout.
@@ -233,10 +233,10 @@ P2
 `ux`, `async-jobs`, `links`, `frontend`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 `POST /api/links` returns `processing_state`, but the non-blocking `after()` branch can fail silently for QStash publishing or extension recovery.
@@ -297,10 +297,10 @@ P1
 `frontend`, `cache`, `realtime`, `data-consistency`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 The app uses TanStack Query, IndexedDB persistence, and Supabase Realtime together.
@@ -357,10 +357,10 @@ P1
 `backend`, `async-jobs`, `reliability`, `qstash`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 Job routes verify QStash signatures and retry on `500`, but the durable “already processed this exact job” contract is not explicit across all job types.
@@ -422,10 +422,10 @@ P1
 `security`, `extension`, `auth`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 The content script currently verifies origin and host, then forwards `CADIE_AUTH_SUCCESS` if a token is present.
@@ -480,10 +480,10 @@ P2
 `backend`, `async-jobs`, `extension`, `data-consistency`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 Extension saves can trigger both the normal QStash enrichment path and the extension-only recovery path.
@@ -538,10 +538,10 @@ P2
 `performance`, `database`, `links`, `search`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 The repo already has performance indexes, but the architecture review surfaced that the long-term strategy for list filtering and search is not yet explicitly defined.
@@ -597,10 +597,10 @@ P3
 `cleanup`, `analytics`, `backend`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 The repo contains an example route that explicitly says it should be deleted if unused.
@@ -650,10 +650,10 @@ P3
 `billing`, `ops`, `docs`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 Checkout logic supports `LEMONSQUEEZY_TEST_MODE`, but the webhook path and operational documentation should make environment isolation explicit.
@@ -707,10 +707,10 @@ P3
 `docs`, `extension`, `auth`
 
 **Repo**  
-`uxmohamed/caddy`
+`heyhassn/caddy`
 
 **Primary contact**  
-`@uxmohamed`
+`@heyhassn`
 
 **Background**  
 The extension stores the token in `chrome.storage.local` and non-sensitive values in `chrome.storage.sync`. The architecture note explicitly says `chrome.storage.session` is not used.
